@@ -8,7 +8,7 @@ Expected function:
     play_war(player1_deck, player2_deck, max_rounds=1000)
 
 Run with:
-    pytest my_tests.py -v
+    pytest test.py -v
 """
 
 import pytest
