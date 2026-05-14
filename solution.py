@@ -33,5 +33,9 @@ def play_war(player1_deck, player2_deck, max_rounds=1000):
 
     Important:
         The input decks should not be mutated.
+        
+    Reference code from above:
+    def play_war(player1_deck, player2_deck, max_rounds=1000):
     """
+    
 
